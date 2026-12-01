@@ -1,0 +1,2 @@
+class LearningManagementSystem:
+    pass
